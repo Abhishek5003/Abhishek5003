@@ -286,6 +286,6 @@ if __name__ == "__main__":
     bg = fetch_bg_base64(BG_URL)
     stats = fetch_github_stats(USERNAME, TOKEN)
     svg = build_svg(bg, stats)
-    with open("https://res.cloudinary.com/spndipml/image/upload/v1798351171/Sunlit_Swan_on_a_Woodland_Pond.png", "w", encoding="utf-8") as f:
+    with open("profile.svg", "w", encoding="utf-8") as f:
         f.write(svg)
     print("Generated profile.svg successfully.")
