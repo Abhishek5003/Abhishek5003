@@ -5,7 +5,7 @@ import urllib.request
 from xml.sax.saxutils import escape
 
 USERNAME = "Abhishek5003"
-BG_URL = "https://res.cloudinary.com/spndipml/image/upload/w_900,q_auto,f_jpg/v1798351171/Sunlit_Swan_on_a_Woodland_Pond.png"
+BG_URL = "https://res.cloudinary.com/spndipml/image/upload/v1798353247/Sunlit_Forest_Canopy_with_Soaring_Bird.png"
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
 
